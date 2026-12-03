@@ -4,7 +4,7 @@
 
 - Họ và tên: Dang Khac Hoang Minh
 - MSSV: 2A202604082
-- Link repo và commit code đã chạy: chưa có commit/link trong workspace hiện tại.
+- Link repo và commit code đã chạy: [K5-L3B-Track3-DAY18-DangKhacHoangMinh-2A202604082-MemorySystems4Agent](https://github.com/dangkhacm-a11y/K5-L3B-Track3-DAY18-DangKhacHoangMinh-2A202604082-MemorySystems4Agent), commit `d19fedb` (bản triển khai và log benchmark).
 - Môi trường: Python 3.12, Windows, PowerShell.
 - Lệnh kiểm chứng: `python lab/tools/check_frozen.py`, `python lab/tools/test_lab.py -q`, `python lab/src/benchmark.py`.
 
@@ -42,7 +42,7 @@ Kết quả: checker báo `FROZEN OK: 39/39`; autograder 27 passed; test cá nh�
 
 ## Bonus và tự đánh giá
 
-Không thực hiện bonus live/provider. Chưa tự chấm rubric điểm thành phần vì cần đối chiếu hướng dẫn chấm của lớp; phần bắt buộc đã chạy kiểm tra như trên. Cần tạo commit và push repo cá nhân trước khi nộp LMS.
+Không thực hiện bonus live/provider. Chưa tự chấm rubric điểm thành phần vì cần đối chiếu hướng dẫn chấm của lớp; phần bắt buộc đã chạy kiểm tra như trên.
 
 ## AI, tài liệu tham khảo và khó khăn
 
